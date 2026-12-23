@@ -173,7 +173,7 @@ If you obtained the data from Kaggle, add the exact dataset URL and dataset auth
 
 ## 👤 Author
 
-**Your Name**  
+**Gourab Saha**  
 Power BI | Data Analytics | Data Visualization
 
 > Replace this placeholder with your preferred GitHub profile name and add your repository link after publishing.
